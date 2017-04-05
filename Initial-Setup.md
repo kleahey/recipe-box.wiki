@@ -33,5 +33,3 @@ At this point, I like to initialize git and do the first commit since it's prett
     git remote add origin https://github.com/"USER"/"REPO".git
     git push origin master
     git checkout -b "version1"
-
-1
